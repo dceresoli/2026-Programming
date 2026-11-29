@@ -58,12 +58,12 @@ consist in few general questions + coding a simple algorithm. The exercises will
 |---|---|---|---|---|
 | 27/11/2026  | 08:30-10:30  | 311 | 16 | Numpy & Matplotlib ([notebook](lec12.zip)) |
 | 01/12/2026  | 08:30-10:30  | 311 | 17 | Applications to chemistry ([notebook](lec13.zip)) |
-| 04/12/2026  | 08:30-10:30  | 311 | 18 | ASE ([notebook](lec14.zip)) |
-| 11/12/2026  | 08:30-10:30  | 311 | 19 | Machine Learning with scikit-learn ([notebook](lec15.zip)) |
-| 15/12/2026  | 08:30-10:30  | 311 | 20 | Chemoinformatics with RDkit ([notebook](lec16.zip)) |
-| 18/12/2026  | 08:30-10:30  | 311 | 21 | Neural networks ([notebook](lec17.zip)) |
-| 22/12/2026  | 08:30-10:30  | 311 | 22 | Vibe coding ([notebook](lec18.zip)) |
-| 08/01/2027  | 08:30-10:30  | 311 | 23 | Python problems & excercise session #3 |
+| 04/12/2026  | 08:30-10:30  | 311 | 18 | Q&A + exercise session #3  ([notebook](ex01.zip)) |
+| 11/12/2026  | 08:30-10:30  | 311 | 19 | Machine Learning with scikit-learn ([notebook](lec14.zip)) |
+| 15/12/2026  | 08:30-10:30  | 311 | 20 | Chemoinformatics with RDkit ([notebook](lec15.zip)) |
+| 18/12/2026  | 08:30-10:30  | 311 | 21 | Neural networks ([notebook](lec16.zip)) |
+| 22/12/2026  | 08:30-10:30  | 311 | 22 | Vibe coding ([notebook](lec11.zip)) |
+| 08/01/2027  | 08:30-10:30  | 311 | 23 | Python problems & excercise session #4 |
 | 12/01/2027  | 08:30-10:30  | 311 | 24 | Excercise session #4 & Farewel |
 
 [Notebooks done (1-7)](notebooks-done-1-7.zip) -- [Notebooks done (8-11)](notebooks-done-8-11.zip) -- [Notebooks done (12-19)](notebooks-done-12-19.zip)
