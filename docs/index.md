@@ -62,7 +62,7 @@ consist in few general questions + coding a simple algorithm. The exercises will
 | 11/12/2026  | 08:30-10:30  | 311 | 19 | Machine Learning with scikit-learn ([notebook](lec14.zip)) |
 | 15/12/2026  | 08:30-10:30  | 311 | 20 | Chemoinformatics with RDkit ([notebook](lec15.zip)) |
 | 18/12/2026  | 08:30-10:30  | 311 | 21 | Neural networks ([notebook](lec16.zip)) |
-| 22/12/2026  | 08:30-10:30  | 311 | 22 | Vibe coding ([notebook](lec11.zip)) |
+| 22/12/2026  | 08:30-10:30  | 311 | 22 | Vibe coding ([slides](https://raw.githubusercontent.com/dceresoli/2026-Programming/main/lec17-slides/lec17-vibe_coding_slides.pdf), [files](lec17.zip)) |
 | 08/01/2027  | 08:30-10:30  | 311 | 23 | Python problems & excercise session #4 |
 | 12/01/2027  | 08:30-10:30  | 311 | 24 | Excercise session #4 & Farewel |
 
